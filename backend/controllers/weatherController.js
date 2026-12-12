@@ -2,7 +2,7 @@ const axios = require("axios");
 
 const getWeather = async (req, res) => {
   const city = req.params.city;
-  const apiKey = "6e7d9a56bc28f44a977b2e8dea702979";
+  const apiKey = process.env.OPENWEATHER_API_KEY || "YOUR_OPENWEATHER_API_KEY";
 
   try {
     const { data } = await axios.get(
